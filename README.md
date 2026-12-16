@@ -1,20 +1,7 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# GoogleAI — repositório arquivado (backup)
 
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/590f4903-f5a2-42b5-a8d8-0a6341d257e4
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+> **Este repositório foi arquivado em 16/12/2026 e é mantido apenas como
+> backup/histórico.** O aplicativo NosConformes foi incorporado ao
+> [luanvsky/confreg-v3](https://github.com/luanvsky/confreg-v3/tree/main/apps/nosconformes),
+> em `apps/nosconformes/`, e o deploy em https://nosconformes.vercel.app/
+> passou a sair de lá. Não faça alterações aqui; elas não serão publicadas.
